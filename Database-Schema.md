@@ -1,7 +1,6 @@
-
 # **Database Schema**
 
-![](file:///C:/Users/cresp/OneDrive/Pictures/My%20Pictures/Inspired.png)
+![Inspired](https://user-images.githubusercontent.com/76798385/120265999-0c647280-c26f-11eb-978b-dfb815eb7fac.png)
 
 ## `users`
 
