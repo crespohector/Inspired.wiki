@@ -1,8 +1,8 @@
 # Wireframes 
 
-## Splash Page: ![](file:///C:/Users/cresp/Downloads/wireframes_inspired-Splash%20Page.png)
+## Splash Page: ![Uploading wireframes_inspired-Splash Page.png…]()
 
-## Explore Page: ![](file:///C:/Users/cresp/Downloads/wireframes_inspired-Home%20Page.png)
+## Explore Page: ![wireframes_inspired-Home Page](https://user-images.githubusercontent.com/76798385/120536772-7b96af80-c3b2-11eb-8cb4-d97b139748fd.png)
 
 # Front End Routes
 
