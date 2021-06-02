@@ -1,4 +1,4 @@
-**Welcome to the Inspired wiki!
+** Welcome to the Inspired wiki!
 
 ## [Feature List](https://github.com/crespohector/Inspired/wiki/MVP-Feature-List)
 
