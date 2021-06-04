@@ -12,9 +12,9 @@
 
 ## Quotes
 
-  * `GET /quotes`                 - Gets all the quotes
-  * `GET /quotes/:quotesId`       - Gets a specific quote
-  * `POST /quotes`                - Posts a new quote
+  * `GET /quotes`                 - Gets all quotes
+  * `GET /quotes/user/:userId`    - Gets all quotes based on user id
+  * `POST /quotes/user/:userId`   - Posts a new quote
   * `PUT /quotes/:quotesId`       - Updates a specific quote
   * `DELETE /quotes/:quotesId`    - Deletes a quote
 
