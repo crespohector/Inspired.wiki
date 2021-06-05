@@ -21,6 +21,7 @@
 ## Collections
 
   * `GET /collections/:userId`                    - Gets all collections by user id
+  * `GET /collections/:id/quotes`                 - Gets all quotes from a collection
   * `POST /collections/:userId`                   - Post a new collection
   * `PUT /collections/:collectionsId/:userId`     - Update a specific collection
   * `DELETE /collections/:collectionsId/:userId`  - Delete a specific collection
