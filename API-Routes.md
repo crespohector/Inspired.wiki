@@ -25,8 +25,8 @@
   * `PUT /collections/:collectionsId/:userId`     - Update a specific collection
   * `DELETE /collections/:collectionsId/:userId`  - Delete a specific collection
 
-### Collection_Quote
-  * `GET /collections/:id/quotes`          - Gets all quotes from a collection
-  * `POST /collections/:id/quotes`         - Add a quote to a collection
-  * `DELETE /collections/:id/quotes`       - Delete a quote from a collection
+> ### Collection_Quote
+>   * `GET /collections/:id/quotes`          - Gets all quotes from a collection
+>   * `POST /collections/:id/quotes`         - Add a quote to a collection
+>   * `DELETE /collections/:id/quotes`       - Delete a quote from a collection
 
